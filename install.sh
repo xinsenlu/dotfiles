@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Creates symlinks from ~ to each file in ~/dotfiles
+# Creates symlinks from ~ to each file in ~/github/dotfiles
 
-DOTFILES="$HOME/dotfiles"
+DOTFILES="$HOME/github/dotfiles"
 
 # map: dotfiles filename -> home symlink name
 declare -A files=(
