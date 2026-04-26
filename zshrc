@@ -57,6 +57,8 @@ alias gco='git checkout'
 # Misc
 alias reload='source ~/.zshrc'
 alias zshrc='$EDITOR ~/.zshrc'
+alias dotpush='git -C "$HOME/github/dotfiles" add -A && git -C "$HOME/github/dotfiles" commit -m "dotfiles update" && git -C "$HOME/github/dotfiles" push'
+alias dotpull='git -C "$HOME/github/dotfiles" pull'
 alias path='echo $PATH | tr ":" "\n"'
 alias ip='curl -s ifconfig.me'
 alias ports='lsof -i -P -n | grep LISTEN'
